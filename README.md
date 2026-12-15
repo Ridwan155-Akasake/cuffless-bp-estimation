@@ -3,6 +3,10 @@
 > *Limitations of Low-Cost PPG Sensors for Cuffless Blood Pressure Estimation Using IoT and Machine Learning*
 >
 > Ridwan Sharif and Arif Mahmud — Daffodil International University, Dhaka, Bangladesh
+>
+> **Published** in *Proceedings of the International Conference on Intelligent Data Analysis and
+> Applications (IDAA 2025)*, Advances in Intelligent Systems Research, Atlantis Press, 2026, pp. 191–205.
+> DOI: [10.2991/978-94-6239-664-7_15](https://doi.org/10.2991/978-94-6239-664-7_15)
 
 A complete IoT + machine-learning research pipeline for estimating blood pressure from a
 fingertip photoplethysmography (PPG) signal — designed, deployed, and tested end-to-end as
@@ -249,9 +253,31 @@ see [`Report and Documentation/`](Report%20and%20Documentation/) — particularl
 
 ---
 
+## Publication
+
+Ridwan Sharif and Arif Mahmud. "Limitations of Low-Cost PPG Sensors for Cuffless Blood Pressure
+Estimation Using IoT and Machine Learning." In *Proceedings of the International Conference on
+Intelligent Data Analysis and Applications (IDAA 2025)*, Advances in Intelligent Systems Research,
+pp. 191–205. Atlantis Press, 2026. https://doi.org/10.2991/978-94-6239-664-7_15
+
+```bibtex
+@inproceedings{sharif2026cuffless,
+  author    = {Sharif, Ridwan and Mahmud, Arif},
+  title     = {Limitations of Low-Cost PPG Sensors for Cuffless Blood Pressure Estimation Using IoT and Machine Learning},
+  booktitle = {Proceedings of the International Conference on Intelligent Data Analysis and Applications (IDAA 2025)},
+  series    = {Advances in Intelligent Systems Research},
+  pages     = {191--205},
+  publisher = {Atlantis Press},
+  year      = {2026},
+  doi       = {10.2991/978-94-6239-664-7_15}
+}
+```
+
+---
+
 ## Repository Status
 
-- **Phase:** completed academic capstone; conference paper produced. Preserved as a portfolio repository.
+- **Phase:** completed academic capstone; peer-reviewed paper published at IDAA 2025 (Atlantis Press, [DOI](https://doi.org/10.2991/978-94-6239-664-7_15)). Preserved as a portfolio repository.
 - **Curation:** experimental datasets and superseded model checkpoints have been moved to [`_archive/`](_archive/) and are not part of the active codebase. Real-subject medical data is gitignored. See [`obsidian-vault/`](obsidian-vault/) for the interactive research graph.
 
 ## Authors
